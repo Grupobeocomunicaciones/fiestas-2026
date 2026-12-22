@@ -3,72 +3,130 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Saludos de fiestas 2026 · Grupo BEO</title>
+<title>¡Gracias, equipo! · Saludos de fiestas 2026</title>
 <meta name="robots" content="noindex">
+<meta property="og:title" content="¡Gracias, equipo! Saludos de fiestas 2026">
+<meta property="og:description" content="Los videos y el flyer de fiestas para enviar a tus clientes por difusión y subir a tu estado.">
+<meta property="og:image" content="https://grupobeocomunicaciones.github.io/fiestas-2026/flyer-gracias-mini.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b0906;--card:#16120c;--ink:#f4efe6;--gold:#d9b86c;--mute:#a99f8d}
+:root{--bg:#0a0805;--card:#15110b;--line:#3a2f1c;--ink:#f6f1e7;--gold:#e0bf72;--gold2:#b98d3e;--mute:#b2a791}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
-header{padding:40px 18px 6px;text-align:center}
-h1{font:italic 500 clamp(38px,10vw,56px)/1.05 "Playfair Display",Georgia,serif;margin:0;color:var(--gold)}
-header p{margin:14px auto 0;max-width:32em;color:var(--mute);font-size:15px}
-.steps{max-width:560px;margin:22px auto 0;padding:0 18px;display:grid;gap:8px;font-size:15px}
-.steps div{background:var(--card);border-radius:12px;padding:10px 14px}
-.steps b{color:var(--gold)}
-main{display:grid;gap:28px;padding:30px 16px 20px;max-width:1180px;margin:0 auto;grid-template-columns:minmax(0,1fr)}
-@media(min-width:900px){main{grid-template-columns:repeat(3,minmax(0,1fr))}}
-section{background:var(--card);border-radius:20px;padding:20px 16px;text-align:center;display:flex;flex-direction:column;gap:12px}
-h2{font-weight:600;font-size:18px;margin:0}
-.d{color:var(--gold);font-size:14px;margin:-6px 0 0}
-video,section>img{width:100%;max-width:380px;margin:0 auto;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000;display:block}
-a.btn,button{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:12px;font:600 16px Montserrat,sans-serif;text-decoration:none;cursor:pointer;border:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+.gold{background:linear-gradient(180deg,#f7e2a8,var(--gold) 45%,var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+/* portada */
+.hero{position:relative;min-height:92svh;display:flex;align-items:flex-end;justify-content:center;text-align:center;padding:40px 20px 56px;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;background:url(anonuevo.jpg) center 30%/cover;filter:saturate(1.1);z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,8,5,.25) 0%,rgba(10,8,5,.55) 40%,var(--bg) 88%);z-index:-1}
+.hero>div{max-width:640px}
+.logos{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:0 0 18px}
+.hero h1{font:italic 500 clamp(48px,13vw,84px)/1 "Playfair Display",Georgia,serif;margin:0}
+.hero .sub{font:500 clamp(20px,5vw,26px)/1.3 "Playfair Display",Georgia,serif;margin:14px 0 22px}
+.hero p{font-size:17px;margin:0 auto 12px;max-width:34em}
+.firma{color:var(--gold);font-style:italic;font-family:"Playfair Display",serif;font-size:19px;margin-top:18px!important}
+.go{display:inline-flex;margin-top:26px;padding:14px 26px;border-radius:999px;background:var(--gold);color:#1a1408;font-weight:600;text-decoration:none;min-height:48px;align-items:center}
+.spark{position:absolute;width:4px;height:4px;border-radius:50%;background:#ffe9b0;box-shadow:0 0 10px 2px rgba(255,220,140,.8);opacity:0;animation:tw 3.2s ease-in-out infinite;z-index:-1}
+@keyframes tw{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.spark{animation:none;opacity:.6}html{scroll-behavior:auto}}
+/* bloques */
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+h2{font:italic 500 clamp(30px,7vw,42px)/1.1 "Playfair Display",Georgia,serif;text-align:center;margin:56px 0 8px}
+.lead{text-align:center;color:var(--mute);max-width:36em;margin:0 auto 26px}
+.steps{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:820px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.step h3{margin:0 0 10px;font-size:17px;display:flex;gap:10px;align-items:center}
+.n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#1a1408;display:grid;place-items:center;font-weight:600}
+.step ol{margin:0;padding-left:20px}.step li{margin:4px 0}
+.tip{font-size:14px;color:var(--mute);margin:12px 0 0}
+.items{display:grid;gap:26px;grid-template-columns:minmax(0,1fr);margin-top:6px}
+@media(min-width:900px){.items{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.item{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px 16px 20px;display:flex;flex-direction:column;gap:12px}
+.item h3{margin:0;text-align:center;font:italic 500 26px/1.1 "Playfair Display",serif}
+.d{color:var(--gold);font-size:14px;margin:-6px 0 0;text-align:center}
+video,.item>img{width:100%;max-width:380px;margin:0 auto;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000;display:block}
+a.btn,button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:14px;font:600 16px Montserrat,sans-serif;text-decoration:none;cursor:pointer;border:0;width:100%}
 a.btn{background:var(--gold);color:#1a1408}
-button{background:transparent;color:var(--gold);border:1.5px solid var(--gold);width:100%}
+button{background:transparent;color:var(--gold);border:1.5px solid var(--gold)}
 button.ok{background:var(--gold);color:#1a1408}
-.txt{background:#0b0906;border-radius:12px;padding:14px;text-align:left;font-size:15px;white-space:pre-line;margin:0}
-.lbl{font-size:13px;color:var(--mute);text-align:left;margin:4px 0 -6px}
-footer{text-align:center;color:var(--mute);font-size:13px;padding:10px 16px 40px;max-width:36em;margin:0 auto}
+a.btn:focus-visible,button:focus-visible,.go:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.lbl{font-size:13px;color:var(--mute);margin:4px 0 -6px}
+.txt{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px;font-size:15px;white-space:pre-line;margin:0}
+.close{text-align:center;padding:60px 20px 70px;max-width:640px;margin:0 auto}
+.close p{margin:0 0 10px}
 </style>
 </head>
 <body>
-<header>
-<h1>Saludos de fiestas</h1>
-<p>Grupo BEO · Círculo Olivos · Altos de Olivos<br>Bajá el video o el flyer, copiá el texto y subilo a tu estado.</p>
-</header>
-<div class="steps">
-<div><b>1.</b> Tocá <b>Descargar</b> y guardalo en el celular.</div>
-<div><b>2.</b> Tocá <b>Copiar texto</b>.</div>
-<div><b>3.</b> Subilo a tu estado de WhatsApp o a tu historia de Instagram y pegá el texto.</div>
+
+<section class="hero" id="top">
+<div>
+<p class="logos">Grupo BEO · Círculo Olivos · Altos de Olivos</p>
+<h1 class="gold">¡Gracias, equipo!</h1>
+<p class="sub">Este año fue posible gracias a ustedes</p>
+<p>Cada fiesta que salió perfecta, cada familia que se fue feliz y cada cliente que volvió a elegirnos tiene detrás el trabajo, la dedicación y el cariño de cada uno de ustedes.</p>
+<p>Gracias de corazón por su excelente labor, por la buena onda y por ponerse la camiseta todos los días. Estamos muy orgullosos del equipo que somos.</p>
+<p>Les dejamos los saludos de fiestas para que los compartan con sus clientes. ¡Ojalá los disfruten tanto como nosotros armándolos!</p>
+<p class="firma">Con mucho cariño, ¡felices fiestas!</p>
+<a class="go" href="#como">Ver los saludos</a>
 </div>
-<main id="list"></main>
-<footer>En iPhone, si el video se abre en vez de bajarse, tocá el botón de compartir y después <b>Guardar video</b>.</footer>
+</section>
+
+<div class="wrap">
+<h2 class="gold" id="como">¿Cómo los comparto?</h2>
+<p class="lead">Es muy fácil, y los textos sirven tanto para mandar por difusión como para subir a tu estado.</p>
+<div class="steps">
+<div class="step"><h3><span class="n">1</span>Descargá el saludo</h3>
+<ol><li>Elegí el video o el flyer que quieras más abajo.</li><li>Tocá <b>Descargar</b>.</li><li>Tocá <b>Copiar texto</b> para llevarte el mensaje.</li></ol>
+<p class="tip">En iPhone, si el video se abre en lugar de bajarse, tocá el botón de compartir y elegí <b>Guardar video</b>.</p></div>
+<div class="step"><h3><span class="n">2</span>Mandalo por difusión</h3>
+<ol><li>En WhatsApp, entrá a tu <b>lista de difusión</b> de clientes.</li><li>Tocá el clip 📎 y elegí el video o el flyer.</li><li>Pegá el texto y enviá.</li></ol>
+<p class="tip">La difusión les llega a los clientes que tienen tu número agendado.</p></div>
+<div class="step"><h3><span class="n">3</span>Subilo a tu estado</h3>
+<ol><li>En WhatsApp, andá a <b>Novedades</b> (Estados) y tocá ➕.</li><li>Elegí el video o el flyer.</li><li>Pegá el texto como descripción y publicalo.</li></ol>
+<p class="tip">También podés subirlo como historia de Instagram.</p></div>
+</div>
+
+<h2 class="gold">Los saludos</h2>
+<p class="lead">Navidad para el 24 de diciembre, Año Nuevo para el 31, y el flyer sirve para las dos fechas.</p>
+<div class="items" id="list"></div>
+</div>
+
+<div class="close">
+<p class="gold" style="font:italic 500 30px/1.2 'Playfair Display',serif">¡Gracias por un año inolvidable!</p>
+<p style="color:var(--mute)">Que el 2027 nos encuentre igual de unidos, festejando juntos.</p>
+</div>
+
 <script>
 {
+const firma='Grupo BEO · Círculo Olivos · Altos de Olivos';
 const items=[
- {t:'Navidad',d:'Para subir el 24-12 · video de 20 s',src:'navidad.mp4',poster:'navidad.jpg',file:'Navidad 2026 - Grupo BEO.mp4',video:true,
-  txt:'¡Feliz Navidad! 🎄✨\nGracias por cada fiesta que vivimos juntos este año.\nQue esta noche, a las 12, no falte el brindis… ¡ni los abrazos!\nFelices Fiestas 🥂'},
- {t:'Feliz Año Nuevo',d:'Para subir el 31-12 · video de 39 s',src:'anonuevo.mp4',poster:'anonuevo.jpg',file:'Feliz 2027 - Grupo BEO.mp4',video:true,
-  txt:'3, 2, 1… ¡Feliz Año Nuevo! 🎆🥂\nEste año festejamos con vos cada abrazo, cada baile y cada brindis. Gracias por elegirnos.\n¡Que el 2027 venga con todo!'},
- {t:'Flyer "Gracias"',d:'Sirve para el 24 y el 31 · imagen',src:'flyer-gracias.jpg',poster:'flyer-gracias-mini.jpg',file:'Felices Fiestas - Gracias - Grupo BEO.jpg',video:false,
-  txt:'Gracias por confiar en nosotros este año 🙌✨\nQue el 2027 nos encuentre brindando juntos.\n¡Felices Fiestas! 🥂'}
+ {t:'Navidad',d:'Para enviar el 24-12 · video de 20 s',src:'navidad.mp4',poster:'navidad.jpg',file:'Navidad 2026 - Grupo BEO.mp4',video:true,
+  txt:`¡Feliz Navidad! 🎄✨\nGracias por elegirnos y por cada fiesta que compartimos este año. Fue un placer acompañarte en momentos tan importantes.\nTe deseamos una Nochebuena llena de abrazos, brindis y alegría junto a los que más querés. 🥂\nCon cariño, todo el equipo de ${firma}`},
+ {t:'Feliz Año Nuevo',d:'Para enviar el 31-12 · video de 39 s',src:'anonuevo.mp4',poster:'anonuevo.jpg',file:'Feliz 2027 - Grupo BEO.mp4',video:true,
+  txt:`3, 2, 1… ¡Feliz Año Nuevo! 🎆🥂\nGracias por confiar en nosotros y por dejarnos ser parte de tus festejos este año.\nQue el 2027 venga con salud, amor y muchos motivos para celebrar. ¡Nos encantará seguir festejando con vos!\nCon cariño, todo el equipo de ${firma}`},
+ {t:'Flyer de agradecimiento',d:'Sirve para el 24 y el 31 · imagen',src:'flyer-gracias.jpg',poster:'flyer-gracias-mini.jpg',file:'Felices Fiestas - Gracias - Grupo BEO.jpg',video:false,
+  txt:`¡Felices Fiestas! ✨\nGracias de corazón por confiar en nosotros este año. Cada fiesta que vivimos juntos fue especial.\nQue el 2027 nos encuentre brindando juntos otra vez. 🥂\nCon cariño, todo el equipo de ${firma}`}
 ];
 const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-document.getElementById('list').innerHTML=items.map((x,i)=>`<section>
-<h2>${esc(x.t)}</h2><p class="d">${esc(x.d)}</p>
+const list=document.getElementById('list');
+list.innerHTML=items.map((x,i)=>`<article class="item">
+<h3 class="gold">${esc(x.t)}</h3><p class="d">${esc(x.d)}</p>
 ${x.video?`<video src="${x.src}" poster="${x.poster}" controls playsinline preload="none"></video>`:`<img src="${x.poster}" alt="${esc(x.t)}">`}
-<a class="btn" href="${x.src}" download="${esc(x.file)}">Descargar ${x.video?'video':'flyer'}</a>
-<p class="lbl">Texto sugerido para tu estado</p>
+<a class="btn" href="${x.src}" download="${esc(x.file)}">⬇ Descargar ${x.video?'video':'flyer'}</a>
+<p class="lbl">Texto para difusión y estado</p>
 <p class="txt" id="t${i}">${esc(x.txt)}</p>
 <button data-i="${i}">Copiar texto</button>
-</section>`).join('');
-document.getElementById('list').addEventListener('click',async e=>{
+</article>`).join('');
+list.addEventListener('click',async e=>{
  const b=e.target.closest('button');if(!b)return;
  const s=items[b.dataset.i].txt;
  try{await navigator.clipboard.writeText(s)}catch(_){const r=document.createRange();r.selectNodeContents(document.getElementById('t'+b.dataset.i));const g=getSelection();g.removeAllRanges();g.addRange(r);document.execCommand('copy')}
- b.textContent='¡Copiado!';b.classList.add('ok');setTimeout(()=>{b.textContent='Copiar texto';b.classList.remove('ok')},1800);
+ b.textContent='¡Copiado! Ya podés pegarlo';b.classList.add('ok');setTimeout(()=>{b.textContent='Copiar texto';b.classList.remove('ok')},2200);
 });
+const hero=document.getElementById('top');
+for(let i=0;i<28;i++){const s=document.createElement('span');s.className='spark';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*70+'%';s.style.animationDelay=(Math.random()*3.2)+'s';hero.appendChild(s)}
 }
 </script>
 </body>
