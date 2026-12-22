@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saludos de fiestas 2026 · Grupo BEO</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0906;--card:#16120c;--ink:#f4efe6;--gold:#d9b86c;--mute:#a99f8d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
+header{padding:40px 18px 6px;text-align:center}
+h1{font:italic 500 clamp(38px,10vw,56px)/1.05 "Playfair Display",Georgia,serif;margin:0;color:var(--gold)}
+header p{margin:14px auto 0;max-width:32em;color:var(--mute);font-size:15px}
+.steps{max-width:560px;margin:22px auto 0;padding:0 18px;display:grid;gap:8px;font-size:15px}
+.steps div{background:var(--card);border-radius:12px;padding:10px 14px}
+.steps b{color:var(--gold)}
+main{display:grid;gap:28px;padding:30px 16px 20px;max-width:1180px;margin:0 auto;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){main{grid-template-columns:repeat(3,minmax(0,1fr))}}
+section{background:var(--card);border-radius:20px;padding:20px 16px;text-align:center;display:flex;flex-direction:column;gap:12px}
+h2{font-weight:600;font-size:18px;margin:0}
+.d{color:var(--gold);font-size:14px;margin:-6px 0 0}
+video,section>img{width:100%;max-width:380px;margin:0 auto;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000;display:block}
+a.btn,button{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:12px;font:600 16px Montserrat,sans-serif;text-decoration:none;cursor:pointer;border:0}
+a.btn{background:var(--gold);color:#1a1408}
+button{background:transparent;color:var(--gold);border:1.5px solid var(--gold);width:100%}
+button.ok{background:var(--gold);color:#1a1408}
+.txt{background:#0b0906;border-radius:12px;padding:14px;text-align:left;font-size:15px;white-space:pre-line;margin:0}
+.lbl{font-size:13px;color:var(--mute);text-align:left;margin:4px 0 -6px}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:10px 16px 40px;max-width:36em;margin:0 auto}
+</style>
+</head>
+<body>
+<header>
+<h1>Saludos de fiestas</h1>
+<p>Grupo BEO · Círculo Olivos · Altos de Olivos<br>Bajá el video o el flyer, copiá el texto y subilo a tu estado.</p>
+</header>
+<div class="steps">
+<div><b>1.</b> Tocá <b>Descargar</b> y guardalo en el celular.</div>
+<div><b>2.</b> Tocá <b>Copiar texto</b>.</div>
+<div><b>3.</b> Subilo a tu estado de WhatsApp o a tu historia de Instagram y pegá el texto.</div>
+</div>
+<main id="list"></main>
+<footer>En iPhone, si el video se abre en vez de bajarse, tocá el botón de compartir y después <b>Guardar video</b>.</footer>
+<script>
+{
+const items=[
+ {t:'Navidad',d:'Para subir el 24-12 · video de 20 s',src:'navidad.mp4',poster:'navidad.jpg',file:'Navidad 2026 - Grupo BEO.mp4',video:true,
+  txt:'¡Feliz Navidad! 🎄✨\nGracias por cada fiesta que vivimos juntos este año.\nQue esta noche, a las 12, no falte el brindis… ¡ni los abrazos!\nFelices Fiestas 🥂'},
+ {t:'Feliz Año Nuevo',d:'Para subir el 31-12 · video de 39 s',src:'anonuevo.mp4',poster:'anonuevo.jpg',file:'Feliz 2027 - Grupo BEO.mp4',video:true,
+  txt:'3, 2, 1… ¡Feliz Año Nuevo! 🎆🥂\nEste año festejamos con vos cada abrazo, cada baile y cada brindis. Gracias por elegirnos.\n¡Que el 2027 venga con todo!'},
+ {t:'Flyer "Gracias"',d:'Sirve para el 24 y el 31 · imagen',src:'flyer-gracias.jpg',poster:'flyer-gracias-mini.jpg',file:'Felices Fiestas - Gracias - Grupo BEO.jpg',video:false,
+  txt:'Gracias por confiar en nosotros este año 🙌✨\nQue el 2027 nos encuentre brindando juntos.\n¡Felices Fiestas! 🥂'}
+];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('list').innerHTML=items.map((x,i)=>`<section>
+<h2>${esc(x.t)}</h2><p class="d">${esc(x.d)}</p>
+${x.video?`<video src="${x.src}" poster="${x.poster}" controls playsinline preload="none"></video>`:`<img src="${x.poster}" alt="${esc(x.t)}">`}
+<a class="btn" href="${x.src}" download="${esc(x.file)}">Descargar ${x.video?'video':'flyer'}</a>
+<p class="lbl">Texto sugerido para tu estado</p>
+<p class="txt" id="t${i}">${esc(x.txt)}</p>
+<button data-i="${i}">Copiar texto</button>
+</section>`).join('');
+document.getElementById('list').addEventListener('click',async e=>{
+ const b=e.target.closest('button');if(!b)return;
+ const s=items[b.dataset.i].txt;
+ try{await navigator.clipboard.writeText(s)}catch(_){const r=document.createRange();r.selectNodeContents(document.getElementById('t'+b.dataset.i));const g=getSelection();g.removeAllRanges();g.addRange(r);document.execCommand('copy')}
+ b.textContent='¡Copiado!';b.classList.add('ok');setTimeout(()=>{b.textContent='Copiar texto';b.classList.remove('ok')},1800);
+});
+}
+</script>
+</body>
+</html>
